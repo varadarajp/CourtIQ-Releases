@@ -11,6 +11,10 @@ Google Play and the App Store.
 
 More about CourtIQ, plans and prices: **https://courtiq.asiiq.co.uk**
 
+**New to CourtIQ? Read the [getting started & data safety guide](https://courtiq.asiiq.co.uk/guide)**
+— installing, updates, backups, the recovery codes to keep safe, and moving to a
+new computer.
+
 Releases marked **Pre-release** are test builds. Use the latest full release
 unless we've asked you to try a test build.
 
@@ -36,19 +40,38 @@ If your browser warns that the file "isn't commonly downloaded", choose
 
 ### Updating
 
-Updates are automatic. CourtIQ checks for a new version when it starts,
-downloads it in the background and asks you to restart. Your club's data stays
-on the computer.
+Updates are automatic. CourtIQ checks for a new version when it starts and
+downloads it in the background. Windows then shows "A new update is ready to
+install", and it installs the next time you close CourtIQ. Your club's data
+stays on the computer.
 
 If you ever need to update by hand, download the latest `.exe` from this page
 and run it. It installs over the old version and keeps your data.
 
 ---
 
+## Keep your club's data safe
+
+Your club's data lives only on the computer that runs CourtIQ — we don't hold a
+copy, so we can't restore it for you.
+
+- Back up after every session: **Settings → Data → Download Backup**, and keep
+  a copy somewhere other than that computer.
+- Keep your recovery codes (backup passphrase, Cloud Backup Code, admin password
+  recovery code, subscription recovery code) off the computer too.
+- Moving to a new computer, or replacing a lost one: back up, install, restore,
+  then move your subscription with its recovery code.
+
+Step by step: https://courtiq.asiiq.co.uk/guide#codes and
+https://courtiq.asiiq.co.uk/guide#moving
+
+---
+
 ## Help
 
-- Setup help and the SmartScreen steps: https://courtiq.asiiq.co.uk/support#windows
-- The app has a built-in manual under **Help**.
+- Getting started, installing and data safety: https://courtiq.asiiq.co.uk/guide
+- The app has a built-in manual: **User Manual** in the sidebar.
+- Support: https://courtiq.asiiq.co.uk/support
 - Email: **support@asiiq.co.uk** — answered by a person. Please don't send us
   your Backup Code or backup files.
 
